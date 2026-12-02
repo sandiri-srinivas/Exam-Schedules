@@ -26,20 +26,20 @@
     <h2>Department of ECE — Examination Schedules</h2>
     <div class="controls">
       <select id="pdfSelector" onchange="switchSchedule()">
-        <option value="III_BTech_Exam_Schedule.pdf">III B.Tech. II Sem — Exam Schedule</option>
+        <option value="8_CBT_SCHEDULE_FOR_IV_BTECH_II_SEMESTER_(R22)_DECEMBER_2026.pdf">III B.Tech. II Sem — Exam Schedule</option>
         <option value="II_BTech_Exam_Schedule.pdf">II B.Tech. II Sem — Exam Schedule</option>
         <option value="IV_BTech_Exam_Schedule.pdf">IV B.Tech. II Sem — Exam Schedule</option>
       </select>
-      <a id="directLink" class="open-btn" href="III_BTech_Exam_Schedule.pdf" target="_blank">Open Full Screen</a>
+      <a id="directLink" class="open-btn" href="8_CBT_SCHEDULE_FOR_IV_BTECH_II_SEMESTER_(R22)_DECEMBER_2026.pdf" target="_blank">Open Full Screen</a>
     </div>
   </div>
 
   <div class="viewer">
-    <iframe id="pdfFrame" src="https://docs.google.com/gview?embedded=true&url=https://YOUR-USERNAME.github.io/exam-schedules/III_BTech_Exam_Schedule.pdf"></iframe>
+    <iframe id="pdfFrame" src="https://docs.google.com/gview?embedded=true&url=https://sandiri-srinivas.github.io/exam-schedules/III_BTech_Exam_Schedule.pdf"></iframe>
   </div>
 
   <script>
-    const baseUrl = "https://YOUR-USERNAME.github.io/exam-schedules/";
+    const baseUrl = "https://sandiri-srinivas.github.io/exam-schedules/";
     function switchSchedule() {
       const file = document.getElementById("pdfSelector").value;
       document.getElementById("pdfFrame").src =
