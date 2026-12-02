@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECE Examination Schedules (AY 2026–2027)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 16px; background: #f8fafc; color: #1e293b; }
+    .header { max-width: 960px; margin: 0 auto 12px auto; }
+    h2 { color: #17365d; margin: 0 0 6px 0; font-size: 20px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+    select, a.open-btn {
+      padding: 10px 14px; font-size: 14px; border-radius: 6px; border: 1px solid #cbd5e1;
+    }
+    select { background: #fff; flex: 1; min-width: 240px; }
+    a.open-btn { background: #17365d; color: #fff; text-decoration: none; font-weight: bold; }
+    .viewer {
+      max-width: 960px; margin: 0 auto; background: #fff;
+      border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden;
+    }
+    iframe { width: 100%; height: 80vh; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>Department of ECE — Examination Schedules</h2>
+    <div class="controls">
+      <select id="pdfSelector" onchange="switchSchedule()">
+        <option value="III_BTech_Exam_Schedule.pdf">III B.Tech. II Sem — Exam Schedule</option>
+        <option value="II_BTech_Exam_Schedule.pdf">II B.Tech. II Sem — Exam Schedule</option>
+        <option value="IV_BTech_Exam_Schedule.pdf">IV B.Tech. II Sem — Exam Schedule</option>
+      </select>
+      <a id="directLink" class="open-btn" href="III_BTech_Exam_Schedule.pdf" target="_blank">Open Full Screen</a>
+    </div>
+  </div>
+
+  <div class="viewer">
+    <iframe id="pdfFrame" src="https://docs.google.com/gview?embedded=true&url=https://YOUR-USERNAME.github.io/exam-schedules/III_BTech_Exam_Schedule.pdf"></iframe>
+  </div>
+
+  <script>
+    const baseUrl = "https://YOUR-USERNAME.github.io/exam-schedules/";
+    function switchSchedule() {
+      const file = document.getElementById("pdfSelector").value;
+      document.getElementById("pdfFrame").src =
+        "https://docs.google.com/gview?embedded=true&url=" + encodeURIComponent(baseUrl + file);
+      document.getElementById("directLink").href = file;
+    }
+  </script>
+</body>
+</html>
